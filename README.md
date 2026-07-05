@@ -1,0 +1,2 @@
+# Pharmacy-Medicine-Inventory-System-Python-Tkinter
+Designed and implemented a Pharmacy Medicine Inventory System using Python and Tkinter.The application allows users to manage medicine inventory by adding medicines, updating stock,selling medicines,viewing inventory,and saving records to a file.The project includes input validation,file handling,and a graphical user interface to improve usability.
